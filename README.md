@@ -40,7 +40,7 @@
 ## Key Findings
 
 ### 1. Geographic Proximity is the Strongest Predictor (90%)
-West African countries cluster together regardless of colonial power — French (50%), British (23%), and Portuguese (15%) colonies share the same color profile because they share a neighborhood and inter-connected independence movements.
+West African countries cluster together regardless of colonial power: French (50%), British (23%), and Portuguese (15%) colonies share the same color profile because they share a neighborhood and inter-connected independence movements.
 
 ### 2. Three Waves of Panafricanist Adoption
 The red-black-gold palette didn't spread uniformly. It came in three distinct waves:
@@ -56,35 +56,35 @@ The red-black-gold palette didn't spread uniformly. It came in three distinct wa
 - **1990s:** Complex diagonals, Y-shapes, and radiating patterns (South Africa, Rwanda)
 
 ### 4. Colonial Power is a Moderate Factor, Not Determinant (50%)
-It matters — but geography, ideology, and timing override it. A country's neighbors and political alignment predict its flag colors better than its former colonizer.
+It matters, but geography, ideology, and timing override it. A country's neighbors and political alignment predict its flag colors better than its former colonizer.
 
 ### 5. Tunisia: The Exception That Proves the Rule
-The only country in its own solo cluster. Tunisia maintained its Ottoman-era crescent-and-star aesthetic while the rest of the continent moved toward Panafricanist or Socialist palettes. Its isolation *validates* the model — if clustering were random, outliers would not be this historically explainable.
+The only country in its own solo cluster. Tunisia maintained its Ottoman-era crescent-and-star aesthetic while the rest of the continent moved toward Panafricanist or Socialist palettes. Its isolation *validates* the model: if clustering were random, outliers would not be this historically explainable.
 
 ---
 
 ## Methodology
 
-### Data Collection — Notebook 01
+### Data Collection: Notebook 01
 - **54 African countries**, manually verified
 - **39 features** per country: geography, colonial history, regional economic blocs, flag metadata, symbols, stripe pattern type, year of adoption vs. year of independence
 
-### Color Extraction — Notebook 02
-- Adaptive K-Means clustering (1–6 colors per flag, elbow method)
+### Color Extraction: Notebook 02
+- Adaptive K-Means clustering (1-6 colors per flag, elbow method)
 - **~200 unique colors** extracted total
 - 1% minimum area threshold to filter micro-detail noise
 - RGB color space with proportion weighting (dominant colors carry more weight)
 
-### Clustering Analysis — Notebook 03
+### Clustering Analysis: Notebook 03
 - Hierarchical clustering with **average linkage**
 - Bidirectional weighted Euclidean distance (color distance + proportion distance)
-- Silhouette score optimization across k = 2–12 → **7 optimal clusters**
-- Silhouette score: **0.260** (modest — appropriate for culturally complex data)
+- Silhouette score optimization across k = 2-12 → **7 optimal clusters**
+- Silhouette score: **0.260** (modest, appropriate for culturally complex data)
 
 ### Validation
 - Cross-referenced with historical independence timelines
 - Geographic pattern verification against African Union regions
-- Temporal analysis: flag adoption year (not independence year — these differ for several countries)
+- Temporal analysis: flag adoption year (not independence year: these differ for several countries)
 
 ---
 
@@ -93,9 +93,9 @@ The only country in its own solo cluster. Tunisia maintained its Ottoman-era cre
 | # | Name | Size | Dominant Colors | Notes |
 |---|------|:----:|-----------------|-------|
 | 1 | Blue-Green Simplicity (British Anglophone) | 3 | ![#4A90E2](https://placehold.co/12x12/4A90E2/4A90E2.png) Blue, Green, White | Former British territories with simple bicolor or tricolor designs |
-| 2 | Blue-Dominant Outliers | 2 | ![#87CEEB](https://placehold.co/12x12/87CEEB/87CEEB.png) Light Blue, White, Black | Unique palettes dominated by blue — geographic and aesthetic outliers |
+| 2 | Blue-Dominant Outliers | 2 | ![#87CEEB](https://placehold.co/12x12/87CEEB/87CEEB.png) Light Blue, White, Black | Unique palettes dominated by blue: geographic and aesthetic outliers |
 | 3 | Central-East Africa Pattern | 4 | ![#50C878](https://placehold.co/12x12/50C878/50C878.png) Green, Red, Black | East/Central African flags with strong black presence |
-| 4 | Panafricanist Movement & Complex Patterns | **26** | ![#FFD700](https://placehold.co/12x12/FFD700/FFD700.png) Gold, Red, Green, Black | Largest cluster — the Pan-African palette (Ethiopian colors) |
+| 4 | Panafricanist Movement & Complex Patterns | **26** | ![#FFD700](https://placehold.co/12x12/FFD700/FFD700.png) Gold, Red, Green, Black | Largest cluster: the Pan-African palette (Ethiopian colors) |
 | 5 | Mixed Regional Patterns | 9 | ![#FF8C00](https://placehold.co/12x12/FF8C00/FF8C00.png) Orange, varied | Diverse designs that don't fit a single ideological pattern |
 | 6 | Socialist Liberation (Red-Black-Gold) | 9 | ![#DC143C](https://placehold.co/12x12/DC143C/DC143C.png) Crimson, Black, Gold | Flags shaped by Marxist liberation movements |
 | 7 | North African Outlier (Tunisia) | 1 | ![#E74C3C](https://placehold.co/12x12/E74C3C/E74C3C.png) Red, White | Solo Ottoman-influenced outlier |
@@ -104,7 +104,7 @@ The only country in its own solo cluster. Tunisia maintained its Ottoman-era cre
 
 ## Visualizations
 
-### 1. Cluster Flag Grid — All 54 Nations
+### 1. Cluster Flag Grid: All 54 Nations
 All flags organized by color cluster. The visual coherence within each group validates the quantitative clustering.
 
 ![Cluster Flag Grid](data/visualizations/01_cluster_flag_grid.png)
@@ -119,7 +119,7 @@ The 5 most representative colors for each cluster, weighted by surface area acro
 ---
 
 ### 3. Geographic Distribution Map
-Regional patterns become immediately visible — West Africa's coherence, North Africa's divergence, and the Pan-African belt across the continent.
+Regional patterns become immediately visible: West Africa's coherence, North Africa's divergence, and the Pan-African belt across the continent.
 
 ![Geographic Map](data/visualizations/03_geographic_cluster_map.png)
 
@@ -139,12 +139,12 @@ One-page visual summary: primary finding, cluster distribution, correlation stre
 
 ---
 
-### 6. Interactive Summary — Full Web Experience
+### 6. Interactive Summary: Full Web Experience
 A fully interactive HTML report with animated stats, cluster exploration modals, flag hover metadata, country search, and a scroll-animated SVG timeline.
 
 **[Open Interactive Summary](https://htmlpreview.github.io/?https://github.com/Mariechanne/African-Flag-Color-Analysis/blob/main/data/visualizations/06_interactive_summary.html)**
 
-> Works offline — open directly in any modern browser, no server required.
+> Works offline: open directly in any modern browser, no server required.
 
 ---
 
@@ -252,8 +252,8 @@ Run notebooks **in order**:
 | Total colors extracted | ~200 |
 | Optimal clusters (k) | 7 |
 | Silhouette score | 0.260 |
-| Largest cluster | Cluster 4 — 26 countries (Panafricanist) |
-| Smallest cluster | Cluster 7 — 1 country (Tunisia) |
+| Largest cluster | Cluster 4: 26 countries (Panafricanist) |
+| Smallest cluster | Cluster 7: 1 country (Tunisia) |
 | Flag images | 54 PNGs |
 | Raw data files | 9 CSVs |
 | Output visualizations | 5 static + 1 interactive |
@@ -266,10 +266,10 @@ Run notebooks **in order**:
 Colonial heritage shows **moderate correlation (50%)** while geographic proximity shows **strong correlation (90%)**. Neighboring countries share aesthetics regardless of which European power once governed them.
 
 ### Ideological Color Solidarity
-Both Panafricanist (Cluster 4) and Socialist liberation (Cluster 6) movements deliberately adopted specific color palettes as political statements — creating visual solidarity that cuts across colonial and geographic lines.
+Both Panafricanist (Cluster 4) and Socialist liberation (Cluster 6) movements deliberately adopted specific color palettes as political statements, creating visual solidarity that cuts across colonial and geographic lines.
 
 ### The `flagYear` vs `independenceYear` Distinction
-Several countries significantly redesigned their flags after independence: South Africa (1910 → 1994), Libya (1951 → 2011), Malawi (1964 → 2012). The analysis uses flag adoption year — not independence year — for temporal accuracy.
+Several countries significantly redesigned their flags after independence: South Africa (1910 → 1994), Libya (1951 → 2011), Malawi (1964 → 2012). The analysis uses flag adoption year: not independence year: for temporal accuracy.
 
 ### Islamic Symbolism
 Islamic motifs (crescents, green) appear in North and East African flags but integrate with rather than override regional and political factors. Tunisia is the clearest case where religious-aesthetic continuity trumped continental solidarity.
@@ -278,17 +278,17 @@ Islamic motifs (crescents, green) appear in North and East African flags but int
 
 ## Future Work
 
-- **LAB color space** — perceptual color distance for more human-accurate clustering
-- **Symbol-based features** — stars, crescents, animals, shields as clustering dimensions
-- **Multi-modal clustering** — combining color + layout structure + symbolism
-- **Continental comparison** — same methodology applied to South American, Caribbean, or Pacific flags
-- **Longitudinal analysis** — track flag redesigns over time as political regimes change
+- **LAB color space**: perceptual color distance for more human-accurate clustering
+- **Symbol-based features**: stars, crescents, animals, shields as clustering dimensions
+- **Multi-modal clustering**: combining color + layout structure + symbolism
+- **Continental comparison**: same methodology applied to South American, Caribbean, or Pacific flags
+- **Longitudinal analysis**: track flag redesigns over time as political regimes change
 
 ---
 
 ## License
 
-This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License**: see the [LICENSE](LICENSE) file for details.
 
 Flag images sourced from [flagcdn.com](https://flagcdn.com). Geographic data from [Natural Earth](https://www.naturalearthdata.com/).
 
@@ -298,10 +298,10 @@ Flag images sourced from [flagcdn.com](https://flagcdn.com). Geographic data fro
 
 This project was created as a data science portfolio piece demonstrating:
 
-- **Statistical methodology** — feature engineering, unsupervised clustering, silhouette analysis
-- **Cultural awareness** — historical context grounds every quantitative result
-- **Visual storytelling** — 5 publication-quality charts + a fully interactive web report
-- **Technical range** — data collection → processing → ML → static viz → interactive HTML
+- **Statistical methodology**: feature engineering, unsupervised clustering, silhouette analysis
+- **Cultural awareness**: historical context grounds every quantitative result
+- **Visual storytelling**: 5 publication-quality charts + a fully interactive web report
+- **Technical range**: data collection → processing → ML → static viz → interactive HTML
 
 **Author:** Marie Chandeste MEDETADJI MIGAN
 **Date:** March 2026
@@ -309,4 +309,4 @@ This project was created as a data science portfolio piece demonstrating:
 
 ---
 
-*"Post-independence Africa chose its own colors. Flags tell a story of regional solidarity, ideological movements, and cultural assertion — more than they tell a story of colonial inheritance."*
+*"Post-independence Africa chose its own colors. Flags tell a story of regional solidarity, ideological movements, and cultural assertion, more than they tell a story of colonial inheritance."*
